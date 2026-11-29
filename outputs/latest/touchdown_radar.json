@@ -9,7 +9,7 @@
     "completed_weeks": 11,
     "first_kickoff": "2026-11-25",
     "last_game": "2026-11-30",
-    "generated_at_et": "2026-11-28T15:14:05-05:00",
+    "generated_at_et": "2026-11-29T15:38:59-05:00",
     "label": "2026-week-12"
   },
   "method": {
@@ -3617,56 +3617,6 @@
     },
     {
       "rank": 72,
-      "player_id": "00-0036410",
-      "player_name": "T.Higgins",
-      "player_full_name": "Tee Higgins",
-      "team": "CIN",
-      "position": "WR",
-      "opponent": "vs NO",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gpwtyv3viwy9q4ewderl",
-      "xtd_per_game": 0.305,
-      "anytime_td_prob": 0.2629,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.143,
-        "recent_tds": 3
-      },
-      "games_scored_last_10": 5,
-      "display": {
-        "player_name": "T. HIGGINS",
-        "hero": "26%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "5 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 6,
-      "tds_last_10": 7,
-      "window_games": 10,
-      "inside_10_targets": 3,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 15,
-      "end_zone_targets_pg": 0.5218,
-      "inside_10_carries_pg": 0.053,
-      "inside_10_targets_pg": 0.2862,
-      "xtd_contribution": {
-        "end_zone_targets": 0.2114,
-        "inside_10_carries": 0.0146,
-        "inside_10_targets": 0.0789
-      },
-      "injury_flag": "Questionable",
-      "flags": []
-    },
-    {
-      "rank": 73,
       "player_id": "00-0040198",
       "player_name": "O.Gordon",
       "player_full_name": "Ollie Gordon II",
@@ -3713,6 +3663,56 @@
         "inside_10_targets": 0.0105
       },
       "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 73,
+      "player_id": "00-0036410",
+      "player_name": "T.Higgins",
+      "player_full_name": "Tee Higgins",
+      "team": "CIN",
+      "position": "WR",
+      "opponent": "vs NO",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gpwtyv3viwy9q4ewderl",
+      "xtd_per_game": 0.305,
+      "anytime_td_prob": 0.2629,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.143,
+        "recent_tds": 3
+      },
+      "games_scored_last_10": 5,
+      "display": {
+        "player_name": "T. HIGGINS",
+        "hero": "26%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "5 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 6,
+      "tds_last_10": 7,
+      "window_games": 10,
+      "inside_10_targets": 3,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 15,
+      "end_zone_targets_pg": 0.5218,
+      "inside_10_carries_pg": 0.053,
+      "inside_10_targets_pg": 0.2862,
+      "xtd_contribution": {
+        "end_zone_targets": 0.2114,
+        "inside_10_carries": 0.0146,
+        "inside_10_targets": 0.0789
+      },
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -4369,56 +4369,6 @@
     },
     {
       "rank": 87,
-      "player_id": "00-0033908",
-      "player_name": "C.Kupp",
-      "player_full_name": "Cooper Kupp",
-      "team": "SEA",
-      "position": "WR",
-      "opponent": "@ SF",
-      "kickoff": "Sunday 16:25 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kjixprihktsfog6wx9sq",
-      "xtd_per_game": 0.2872,
-      "anytime_td_prob": 0.2496,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 2
-      },
-      "games_scored_last_10": 3,
-      "display": {
-        "player_name": "C. KUPP",
-        "hero": "25%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "3 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 4,
-      "end_zone_targets": 5,
-      "tds_last_10": 3,
-      "window_games": 10,
-      "inside_10_targets": 4,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 16,
-      "end_zone_targets_pg": 0.4332,
-      "inside_10_carries_pg": 0.0503,
-      "inside_10_targets_pg": 0.3546,
-      "xtd_contribution": {
-        "end_zone_targets": 0.1755,
-        "inside_10_carries": 0.0139,
-        "inside_10_targets": 0.0978
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 88,
       "player_id": "00-0040870",
       "player_name": "J.Lane",
       "player_full_name": "Ja'Kobi Lane",
@@ -4468,6 +4418,56 @@
       "flags": [
         "rookie"
       ]
+    },
+    {
+      "rank": 88,
+      "player_id": "00-0033908",
+      "player_name": "C.Kupp",
+      "player_full_name": "Cooper Kupp",
+      "team": "SEA",
+      "position": "WR",
+      "opponent": "@ SF",
+      "kickoff": "Sunday 16:25 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kjixprihktsfog6wx9sq",
+      "xtd_per_game": 0.2872,
+      "anytime_td_prob": 0.2496,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.286,
+        "recent_tds": 2
+      },
+      "games_scored_last_10": 3,
+      "display": {
+        "player_name": "C. KUPP",
+        "hero": "25%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "3 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 4,
+      "end_zone_targets": 5,
+      "tds_last_10": 3,
+      "window_games": 10,
+      "inside_10_targets": 4,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 16,
+      "end_zone_targets_pg": 0.4332,
+      "inside_10_carries_pg": 0.0503,
+      "inside_10_targets_pg": 0.3546,
+      "xtd_contribution": {
+        "end_zone_targets": 0.1755,
+        "inside_10_carries": 0.0139,
+        "inside_10_targets": 0.0978
+      },
+      "injury_flag": "",
+      "flags": []
     },
     {
       "rank": 89,
@@ -5227,56 +5227,6 @@
     },
     {
       "rank": 104,
-      "player_id": "00-0039410",
-      "player_name": "R.Flournoy",
-      "player_full_name": "Ryan Flournoy",
-      "team": "DAL",
-      "position": "WR",
-      "opponent": "vs PHI",
-      "kickoff": "Thursday 16:30 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",
-      "xtd_per_game": 0.2562,
-      "anytime_td_prob": 0.226,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.571,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 3,
-      "display": {
-        "player_name": "R. FLOURNOY",
-        "hero": "23%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "3 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 5,
-      "end_zone_targets": 4,
-      "tds_last_10": 3,
-      "window_games": 10,
-      "inside_10_targets": 5,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 13,
-      "end_zone_targets_pg": 0.3268,
-      "inside_10_carries_pg": 0.0592,
-      "inside_10_targets_pg": 0.3898,
-      "xtd_contribution": {
-        "end_zone_targets": 0.1324,
-        "inside_10_carries": 0.0163,
-        "inside_10_targets": 0.1075
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 105,
       "player_id": "00-0036158",
       "player_name": "J.Dobbins",
       "player_full_name": "J.K. Dobbins",
@@ -5321,6 +5271,56 @@
         "end_zone_targets": 0.0235,
         "inside_10_carries": 0.2176,
         "inside_10_targets": 0.015
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 105,
+      "player_id": "00-0039410",
+      "player_name": "R.Flournoy",
+      "player_full_name": "Ryan Flournoy",
+      "team": "DAL",
+      "position": "WR",
+      "opponent": "vs PHI",
+      "kickoff": "Thursday 16:30 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",
+      "xtd_per_game": 0.2562,
+      "anytime_td_prob": 0.226,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.571,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 3,
+      "display": {
+        "player_name": "R. FLOURNOY",
+        "hero": "23%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "3 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 5,
+      "end_zone_targets": 4,
+      "tds_last_10": 3,
+      "window_games": 10,
+      "inside_10_targets": 5,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 13,
+      "end_zone_targets_pg": 0.3268,
+      "inside_10_carries_pg": 0.0592,
+      "inside_10_targets_pg": 0.3898,
+      "xtd_contribution": {
+        "end_zone_targets": 0.1324,
+        "inside_10_carries": 0.0163,
+        "inside_10_targets": 0.1075
       },
       "injury_flag": "",
       "flags": []
@@ -6841,58 +6841,6 @@
     },
     {
       "rank": 136,
-      "player_id": "00-0038953",
-      "player_name": "D.Drummond",
-      "player_full_name": "Dylan Drummond",
-      "team": "ATL",
-      "position": "WR",
-      "opponent": "@ MIN",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dnsdkt0cipteiwgsblmr",
-      "xtd_per_game": 0.2218,
-      "anytime_td_prob": 0.1989,
-      "trend": {
-        "direction": "",
-        "recent_games": 3,
-        "earlier_games": 1,
-        "games_in_window": 4,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.0,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 0,
-      "display": {
-        "player_name": "D. DRUMMOND",
-        "hero": "20%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "0 OF 4",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "\u2014",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 1,
-      "tds_last_10": 0,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 4,
-      "end_zone_targets_pg": 0.2267,
-      "inside_10_carries_pg": 0.1259,
-      "inside_10_targets_pg": 0.3454,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0919,
-        "inside_10_carries": 0.0347,
-        "inside_10_targets": 0.0953
-      },
-      "injury_flag": "",
-      "flags": [
-        "no_current_data"
-      ]
-    },
-    {
-      "rank": 137,
       "player_id": "00-0041116",
       "player_name": "J.Endries",
       "player_full_name": "Jack Endries",
@@ -6941,6 +6889,58 @@
       "injury_flag": "",
       "flags": [
         "rookie"
+      ]
+    },
+    {
+      "rank": 137,
+      "player_id": "00-0038953",
+      "player_name": "D.Drummond",
+      "player_full_name": "Dylan Drummond",
+      "team": "ATL",
+      "position": "WR",
+      "opponent": "@ MIN",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dnsdkt0cipteiwgsblmr",
+      "xtd_per_game": 0.2218,
+      "anytime_td_prob": 0.1989,
+      "trend": {
+        "direction": "",
+        "recent_games": 3,
+        "earlier_games": 1,
+        "games_in_window": 4,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.0,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 0,
+      "display": {
+        "player_name": "D. DRUMMOND",
+        "hero": "20%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "0 OF 4",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "\u2014",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 1,
+      "tds_last_10": 0,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 4,
+      "end_zone_targets_pg": 0.2267,
+      "inside_10_carries_pg": 0.1259,
+      "inside_10_targets_pg": 0.3454,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0919,
+        "inside_10_carries": 0.0347,
+        "inside_10_targets": 0.0953
+      },
+      "injury_flag": "",
+      "flags": [
+        "no_current_data"
       ]
     },
     {
@@ -7851,58 +7851,6 @@
     },
     {
       "rank": 156,
-      "player_id": "00-0041529",
-      "player_name": "K.Coleman",
-      "player_full_name": "Kevin Coleman Jr.",
-      "team": "MIA",
-      "position": "WR",
-      "opponent": "vs NYJ",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nqqd4zjnxephjb4qziww",
-      "xtd_per_game": 0.2046,
-      "anytime_td_prob": 0.185,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 6,
-        "games_in_window": 9,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 0.5,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 2,
-      "display": {
-        "player_name": "K. COLEMAN JR.",
-        "hero": "18%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "2 OF 9",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 2,
-      "tds_last_10": 2,
-      "window_games": 10,
-      "inside_10_targets": 3,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 8,
-      "end_zone_targets_pg": 0.2345,
-      "inside_10_carries_pg": 0.0839,
-      "inside_10_targets_pg": 0.3136,
-      "xtd_contribution": {
-        "end_zone_targets": 0.095,
-        "inside_10_carries": 0.0231,
-        "inside_10_targets": 0.0865
-      },
-      "injury_flag": "",
-      "flags": [
-        "rookie"
-      ]
-    },
-    {
-      "rank": 157,
       "player_id": "00-0041100",
       "player_name": "J.Cameron",
       "player_full_name": "Josh Cameron",
@@ -7935,6 +7883,58 @@
       "inside_10_opportunities": 3,
       "end_zone_targets": 2,
       "tds_last_10": 3,
+      "window_games": 10,
+      "inside_10_targets": 3,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 8,
+      "end_zone_targets_pg": 0.2345,
+      "inside_10_carries_pg": 0.0839,
+      "inside_10_targets_pg": 0.3136,
+      "xtd_contribution": {
+        "end_zone_targets": 0.095,
+        "inside_10_carries": 0.0231,
+        "inside_10_targets": 0.0865
+      },
+      "injury_flag": "",
+      "flags": [
+        "rookie"
+      ]
+    },
+    {
+      "rank": 157,
+      "player_id": "00-0041529",
+      "player_name": "K.Coleman",
+      "player_full_name": "Kevin Coleman Jr.",
+      "team": "MIA",
+      "position": "WR",
+      "opponent": "vs NYJ",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nqqd4zjnxephjb4qziww",
+      "xtd_per_game": 0.2046,
+      "anytime_td_prob": 0.185,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 6,
+        "games_in_window": 9,
+        "recent_chances_per_game": 0.0,
+        "earlier_chances_per_game": 0.5,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "K. COLEMAN JR.",
+        "hero": "18%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 9",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 2,
+      "tds_last_10": 2,
       "window_games": 10,
       "inside_10_targets": 3,
       "inside_10_carries": 0,
@@ -8557,6 +8557,56 @@
     },
     {
       "rank": 170,
+      "player_id": "00-0039359",
+      "player_name": "C.Stover",
+      "player_full_name": "Cade Stover",
+      "team": "HOU",
+      "position": "TE",
+      "opponent": "vs BAL",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayunuq2btvrplk8s5aau",
+      "xtd_per_game": 0.1907,
+      "anytime_td_prob": 0.1736,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.429,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 0,
+      "display": {
+        "player_name": "C. STOVER",
+        "hero": "17%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "0 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 5,
+      "end_zone_targets": 0,
+      "tds_last_10": 0,
+      "window_games": 10,
+      "inside_10_targets": 2,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 6,
+      "end_zone_targets_pg": 0.0814,
+      "inside_10_carries_pg": 0.1057,
+      "inside_10_targets_pg": 0.4663,
+      "xtd_contribution": {
+        "end_zone_targets": 0.033,
+        "inside_10_carries": 0.0291,
+        "inside_10_targets": 0.1286
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 171,
       "player_id": "00-0041032",
       "player_name": "K.Sadiq",
       "player_full_name": "Kenyon Sadiq",
@@ -8606,56 +8656,6 @@
       "flags": [
         "rookie"
       ]
-    },
-    {
-      "rank": 171,
-      "player_id": "00-0039359",
-      "player_name": "C.Stover",
-      "player_full_name": "Cade Stover",
-      "team": "HOU",
-      "position": "TE",
-      "opponent": "vs BAL",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayunuq2btvrplk8s5aau",
-      "xtd_per_game": 0.1907,
-      "anytime_td_prob": 0.1736,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.429,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 0,
-      "display": {
-        "player_name": "C. STOVER",
-        "hero": "17%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "0 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 5,
-      "end_zone_targets": 0,
-      "tds_last_10": 0,
-      "window_games": 10,
-      "inside_10_targets": 2,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 6,
-      "end_zone_targets_pg": 0.0814,
-      "inside_10_carries_pg": 0.1057,
-      "inside_10_targets_pg": 0.4663,
-      "xtd_contribution": {
-        "end_zone_targets": 0.033,
-        "inside_10_carries": 0.0291,
-        "inside_10_targets": 0.1286
-      },
-      "injury_flag": "",
-      "flags": []
     },
     {
       "rank": 172,
@@ -8963,56 +8963,6 @@
     },
     {
       "rank": 178,
-      "player_id": "00-0037746",
-      "player_name": "Br.Robinson",
-      "player_full_name": "Brian Robinson",
-      "team": "ATL",
-      "position": "RB",
-      "opponent": "@ MIN",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n1xhex1ytisxcbcggqu7",
-      "xtd_per_game": 0.1844,
-      "anytime_td_prob": 0.1684,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 1.0,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 3
-      },
-      "games_scored_last_10": 2,
-      "display": {
-        "player_name": "B. ROBINSON",
-        "hero": "17%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "2 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 5,
-      "end_zone_targets": 0,
-      "tds_last_10": 4,
-      "window_games": 10,
-      "inside_10_targets": 1,
-      "inside_10_carries": 3,
-      "goal_line_carries": 1,
-      "games_played": 15,
-      "end_zone_targets_pg": 0.0428,
-      "inside_10_carries_pg": 0.4385,
-      "inside_10_targets_pg": 0.1678,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0174,
-        "inside_10_carries": 0.1208,
-        "inside_10_targets": 0.0463
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 179,
       "player_id": "00-0039746",
       "player_name": "W.Shipley",
       "player_full_name": "Will Shipley",
@@ -9057,6 +9007,56 @@
         "end_zone_targets": 0.0275,
         "inside_10_carries": 0.1394,
         "inside_10_targets": 0.0175
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 179,
+      "player_id": "00-0037746",
+      "player_name": "Br.Robinson",
+      "player_full_name": "Brian Robinson",
+      "team": "ATL",
+      "position": "RB",
+      "opponent": "@ MIN",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n1xhex1ytisxcbcggqu7",
+      "xtd_per_game": 0.1844,
+      "anytime_td_prob": 0.1684,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 1.0,
+        "earlier_chances_per_game": 0.286,
+        "recent_tds": 3
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "B. ROBINSON",
+        "hero": "17%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 5,
+      "end_zone_targets": 0,
+      "tds_last_10": 4,
+      "window_games": 10,
+      "inside_10_targets": 1,
+      "inside_10_carries": 3,
+      "goal_line_carries": 1,
+      "games_played": 15,
+      "end_zone_targets_pg": 0.0428,
+      "inside_10_carries_pg": 0.4385,
+      "inside_10_targets_pg": 0.1678,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0174,
+        "inside_10_carries": 0.1208,
+        "inside_10_targets": 0.0463
       },
       "injury_flag": "",
       "flags": []
@@ -9719,58 +9719,6 @@
     },
     {
       "rank": 193,
-      "player_id": "00-0038098",
-      "player_name": "P.Strong",
-      "player_full_name": "Pierre Strong",
-      "team": "GB",
-      "position": "RB",
-      "opponent": "@ LA",
-      "kickoff": "Wednesday 20:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aa0nufst85vutgor1fqv",
-      "xtd_per_game": 0.1711,
-      "anytime_td_prob": 0.1573,
-      "trend": {
-        "direction": "",
-        "recent_games": 3,
-        "earlier_games": 1,
-        "games_in_window": 4,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.0,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 0,
-      "display": {
-        "player_name": "P. STRONG",
-        "hero": "16%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "0 OF 4",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "\u2014",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 0,
-      "tds_last_10": 0,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 2,
-      "goal_line_carries": 1,
-      "games_played": 4,
-      "end_zone_targets_pg": 0.1017,
-      "inside_10_carries_pg": 0.3759,
-      "inside_10_targets_pg": 0.0954,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0412,
-        "inside_10_carries": 0.1035,
-        "inside_10_targets": 0.0263
-      },
-      "injury_flag": "",
-      "flags": [
-        "rookie"
-      ]
-    },
-    {
-      "rank": 194,
       "player_id": "00-0039921",
       "player_name": "T.Benson",
       "player_full_name": "Trey Benson",
@@ -9819,6 +9767,58 @@
       "injury_flag": "",
       "flags": [
         "no_current_data"
+      ]
+    },
+    {
+      "rank": 194,
+      "player_id": "00-0038098",
+      "player_name": "P.Strong",
+      "player_full_name": "Pierre Strong",
+      "team": "GB",
+      "position": "RB",
+      "opponent": "@ LA",
+      "kickoff": "Wednesday 20:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aa0nufst85vutgor1fqv",
+      "xtd_per_game": 0.1711,
+      "anytime_td_prob": 0.1573,
+      "trend": {
+        "direction": "",
+        "recent_games": 3,
+        "earlier_games": 1,
+        "games_in_window": 4,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.0,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 0,
+      "display": {
+        "player_name": "P. STRONG",
+        "hero": "16%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "0 OF 4",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "\u2014",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 0,
+      "tds_last_10": 0,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 2,
+      "goal_line_carries": 1,
+      "games_played": 4,
+      "end_zone_targets_pg": 0.1017,
+      "inside_10_carries_pg": 0.3759,
+      "inside_10_targets_pg": 0.0954,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0412,
+        "inside_10_carries": 0.1035,
+        "inside_10_targets": 0.0263
+      },
+      "injury_flag": "",
+      "flags": [
+        "rookie"
       ]
     },
     {
@@ -10781,56 +10781,6 @@
     },
     {
       "rank": 214,
-      "player_id": "00-0036442",
-      "player_name": "J.Burrow",
-      "player_full_name": "Joe Burrow",
-      "team": "CIN",
-      "position": "QB",
-      "opponent": "vs NO",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
-      "xtd_per_game": 0.1535,
-      "anytime_td_prob": 0.1423,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.429,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 3,
-      "display": {
-        "player_name": "J. BURROW",
-        "hero": "14%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "3 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 5,
-      "end_zone_targets": 0,
-      "tds_last_10": 3,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 5,
-      "goal_line_carries": 3,
-      "games_played": 10,
-      "end_zone_targets_pg": 0.0581,
-      "inside_10_carries_pg": 0.4171,
-      "inside_10_targets_pg": 0.0545,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0235,
-        "inside_10_carries": 0.1149,
-        "inside_10_targets": 0.015
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 215,
       "player_id": "00-0035359",
       "player_name": "D.Sills",
       "player_full_name": "David Sills",
@@ -10880,6 +10830,56 @@
       "flags": [
         "no_current_data"
       ]
+    },
+    {
+      "rank": 215,
+      "player_id": "00-0036442",
+      "player_name": "J.Burrow",
+      "player_full_name": "Joe Burrow",
+      "team": "CIN",
+      "position": "QB",
+      "opponent": "vs NO",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
+      "xtd_per_game": 0.1535,
+      "anytime_td_prob": 0.1423,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.429,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 3,
+      "display": {
+        "player_name": "J. BURROW",
+        "hero": "14%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "3 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 5,
+      "end_zone_targets": 0,
+      "tds_last_10": 3,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 5,
+      "goal_line_carries": 3,
+      "games_played": 10,
+      "end_zone_targets_pg": 0.0581,
+      "inside_10_carries_pg": 0.4171,
+      "inside_10_targets_pg": 0.0545,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0235,
+        "inside_10_carries": 0.1149,
+        "inside_10_targets": 0.015
+      },
+      "injury_flag": "",
+      "flags": []
     },
     {
       "rank": 216,
@@ -10983,58 +10983,6 @@
     },
     {
       "rank": 218,
-      "player_id": "00-0041096",
-      "player_name": "K.Allen",
-      "player_full_name": "Kaytron Allen",
-      "team": "MIA",
-      "position": "RB",
-      "opponent": "vs NYJ",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/waqz5otrugqhpriy0tdm",
-      "xtd_per_game": 0.1521,
-      "anytime_td_prob": 0.1411,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 2,
-        "games_in_window": 5,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.5,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 0,
-      "display": {
-        "player_name": "K. ALLEN",
-        "hero": "14%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "0 OF 5",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 0,
-      "tds_last_10": 0,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 2,
-      "goal_line_carries": 1,
-      "games_played": 5,
-      "end_zone_targets_pg": 0.0904,
-      "inside_10_carries_pg": 0.3341,
-      "inside_10_targets_pg": 0.0848,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0366,
-        "inside_10_carries": 0.092,
-        "inside_10_targets": 0.0234
-      },
-      "injury_flag": "",
-      "flags": [
-        "rookie"
-      ]
-    },
-    {
-      "rank": 219,
       "player_id": "00-0039757",
       "player_name": "T.Jennings",
       "player_full_name": "Terrell Jennings",
@@ -11083,6 +11031,58 @@
       "injury_flag": "",
       "flags": [
         "no_current_data"
+      ]
+    },
+    {
+      "rank": 219,
+      "player_id": "00-0041096",
+      "player_name": "K.Allen",
+      "player_full_name": "Kaytron Allen",
+      "team": "MIA",
+      "position": "RB",
+      "opponent": "vs NYJ",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/waqz5otrugqhpriy0tdm",
+      "xtd_per_game": 0.1521,
+      "anytime_td_prob": 0.1411,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 2,
+        "games_in_window": 5,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.5,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 0,
+      "display": {
+        "player_name": "K. ALLEN",
+        "hero": "14%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "0 OF 5",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 0,
+      "tds_last_10": 0,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 2,
+      "goal_line_carries": 1,
+      "games_played": 5,
+      "end_zone_targets_pg": 0.0904,
+      "inside_10_carries_pg": 0.3341,
+      "inside_10_targets_pg": 0.0848,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0366,
+        "inside_10_carries": 0.092,
+        "inside_10_targets": 0.0234
+      },
+      "injury_flag": "",
+      "flags": [
+        "rookie"
       ]
     },
     {
@@ -12151,56 +12151,6 @@
     },
     {
       "rank": 241,
-      "player_id": "00-0029604",
-      "player_name": "K.Cousins",
-      "player_full_name": "Kirk Cousins",
-      "team": "MIN",
-      "position": "QB",
-      "opponent": "vs ATL",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/za7cynvpwlsro1tsaijk",
-      "xtd_per_game": 0.1351,
-      "anytime_td_prob": 0.1264,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.143,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 2,
-      "display": {
-        "player_name": "K. COUSINS",
-        "hero": "13%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "2 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 0,
-      "tds_last_10": 2,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 3,
-      "goal_line_carries": 3,
-      "games_played": 8,
-      "end_zone_targets_pg": 0.0678,
-      "inside_10_carries_pg": 0.327,
-      "inside_10_targets_pg": 0.0636,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0275,
-        "inside_10_carries": 0.0901,
-        "inside_10_targets": 0.0175
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 242,
       "player_id": "00-0037545",
       "player_name": "R.Shaheed",
       "player_full_name": "Rashid Shaheed",
@@ -12245,6 +12195,56 @@
         "end_zone_targets": 0.0581,
         "inside_10_carries": 0.0126,
         "inside_10_targets": 0.0644
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 242,
+      "player_id": "00-0029604",
+      "player_name": "K.Cousins",
+      "player_full_name": "Kirk Cousins",
+      "team": "MIN",
+      "position": "QB",
+      "opponent": "vs ATL",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/za7cynvpwlsro1tsaijk",
+      "xtd_per_game": 0.1351,
+      "anytime_td_prob": 0.1264,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.143,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "K. COUSINS",
+        "hero": "13%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 0,
+      "tds_last_10": 2,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 3,
+      "goal_line_carries": 3,
+      "games_played": 8,
+      "end_zone_targets_pg": 0.0678,
+      "inside_10_carries_pg": 0.327,
+      "inside_10_targets_pg": 0.0636,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0275,
+        "inside_10_carries": 0.0901,
+        "inside_10_targets": 0.0175
       },
       "injury_flag": "",
       "flags": []
@@ -13813,56 +13813,6 @@
     },
     {
       "rank": 274,
-      "player_id": "00-0039405",
-      "player_name": "J.Jordan",
-      "player_full_name": "Jawhar Jordan",
-      "team": "HOU",
-      "position": "RB",
-      "opponent": "vs BAL",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dfmute7vcxghlrgmx9ch",
-      "xtd_per_game": 0.1056,
-      "anytime_td_prob": 0.1002,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 2,
-        "games_in_window": 5,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 1.0,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 1,
-      "display": {
-        "player_name": "J. JORDAN",
-        "hero": "10%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "1 OF 5",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 0,
-      "tds_last_10": 1,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 4,
-      "end_zone_targets_pg": 0.1017,
-      "inside_10_carries_pg": 0.1384,
-      "inside_10_targets_pg": 0.0954,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0412,
-        "inside_10_carries": 0.0381,
-        "inside_10_targets": 0.0263
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 275,
       "player_id": "00-0040179",
       "player_name": "D.Giddens",
       "player_full_name": "DJ Giddens",
@@ -13907,6 +13857,56 @@
         "end_zone_targets": 0.0412,
         "inside_10_carries": 0.0364,
         "inside_10_targets": 0.028
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 275,
+      "player_id": "00-0039405",
+      "player_name": "J.Jordan",
+      "player_full_name": "Jawhar Jordan",
+      "team": "HOU",
+      "position": "RB",
+      "opponent": "vs BAL",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dfmute7vcxghlrgmx9ch",
+      "xtd_per_game": 0.1056,
+      "anytime_td_prob": 0.1002,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 2,
+        "games_in_window": 5,
+        "recent_chances_per_game": 0.0,
+        "earlier_chances_per_game": 1.0,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 1,
+      "display": {
+        "player_name": "J. JORDAN",
+        "hero": "10%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "1 OF 5",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 0,
+      "tds_last_10": 1,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 4,
+      "end_zone_targets_pg": 0.1017,
+      "inside_10_carries_pg": 0.1384,
+      "inside_10_targets_pg": 0.0954,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0412,
+        "inside_10_carries": 0.0381,
+        "inside_10_targets": 0.0263
       },
       "injury_flag": "",
       "flags": []
@@ -14108,7 +14108,7 @@
         "inside_10_carries": 0.0404,
         "inside_10_targets": 0.0234
       },
-      "injury_flag": "Questionable",
+      "injury_flag": "",
       "flags": []
     },
     {
@@ -14865,56 +14865,6 @@
     },
     {
       "rank": 295,
-      "player_id": "00-0039875",
-      "player_name": "R.Davis",
-      "player_full_name": "Ray Davis",
-      "team": "BUF",
-      "position": "RB",
-      "opponent": "vs KC",
-      "kickoff": "Thursday 20:20 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o1pjw2vvag9cz7bw1kte",
-      "xtd_per_game": 0.0851,
-      "anytime_td_prob": 0.0816,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 1,
-      "display": {
-        "player_name": "R. DAVIS",
-        "hero": "8%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "1 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 0,
-      "tds_last_10": 1,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 1,
-      "goal_line_carries": 1,
-      "games_played": 10,
-      "end_zone_targets_pg": 0.0581,
-      "inside_10_carries_pg": 0.1581,
-      "inside_10_targets_pg": 0.0652,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0235,
-        "inside_10_carries": 0.0435,
-        "inside_10_targets": 0.018
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 296,
       "player_id": "00-0038046",
       "player_name": "C.Kolar",
       "player_full_name": "Charlie Kolar",
@@ -14959,6 +14909,56 @@
         "end_zone_targets": 0.0233,
         "inside_10_carries": 0.0185,
         "inside_10_targets": 0.0433
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 296,
+      "player_id": "00-0039875",
+      "player_name": "R.Davis",
+      "player_full_name": "Ray Davis",
+      "team": "BUF",
+      "position": "RB",
+      "opponent": "vs KC",
+      "kickoff": "Thursday 20:20 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o1pjw2vvag9cz7bw1kte",
+      "xtd_per_game": 0.0851,
+      "anytime_td_prob": 0.0816,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.286,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 1,
+      "display": {
+        "player_name": "R. DAVIS",
+        "hero": "8%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "1 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 0,
+      "tds_last_10": 1,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 1,
+      "goal_line_carries": 1,
+      "games_played": 10,
+      "end_zone_targets_pg": 0.0581,
+      "inside_10_carries_pg": 0.1581,
+      "inside_10_targets_pg": 0.0652,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0235,
+        "inside_10_carries": 0.0435,
+        "inside_10_targets": 0.018
       },
       "injury_flag": "",
       "flags": []
@@ -15515,56 +15515,6 @@
     },
     {
       "rank": 308,
-      "player_id": "00-0039920",
-      "player_name": "M.Corley",
-      "player_full_name": "Malachi Corley",
-      "team": "CLE",
-      "position": "WR",
-      "opponent": "vs LV",
-      "kickoff": "Sunday 20:20 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lay1p8pvwrglmqorc6ev",
-      "xtd_per_game": 0.0704,
-      "anytime_td_prob": 0.068,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.143,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 0,
-      "display": {
-        "player_name": "M. CORLEY",
-        "hero": "7%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "0 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 0,
-      "tds_last_10": 0,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 8,
-      "end_zone_targets_pg": 0.0678,
-      "inside_10_carries_pg": 0.0881,
-      "inside_10_targets_pg": 0.0678,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0275,
-        "inside_10_carries": 0.0243,
-        "inside_10_targets": 0.0187
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 309,
       "player_id": "00-0038794",
       "player_name": "J.McLaughlin",
       "player_full_name": "Jaleel McLaughlin",
@@ -15609,6 +15559,56 @@
         "end_zone_targets": 0.0275,
         "inside_10_carries": 0.0254,
         "inside_10_targets": 0.0175
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 309,
+      "player_id": "00-0039920",
+      "player_name": "M.Corley",
+      "player_full_name": "Malachi Corley",
+      "team": "CLE",
+      "position": "WR",
+      "opponent": "vs LV",
+      "kickoff": "Sunday 20:20 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lay1p8pvwrglmqorc6ev",
+      "xtd_per_game": 0.0704,
+      "anytime_td_prob": 0.068,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.143,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 0,
+      "display": {
+        "player_name": "M. CORLEY",
+        "hero": "7%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "0 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 0,
+      "tds_last_10": 0,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 8,
+      "end_zone_targets_pg": 0.0678,
+      "inside_10_carries_pg": 0.0881,
+      "inside_10_targets_pg": 0.0678,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0275,
+        "inside_10_carries": 0.0243,
+        "inside_10_targets": 0.0187
       },
       "injury_flag": "",
       "flags": []

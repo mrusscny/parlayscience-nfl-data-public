@@ -1,4 +1,4 @@
-Generated at 2026-12-03 10:07:53 EST
+Generated at 2026-12-04 15:57:39 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -30,15 +30,6 @@ Support Stats:
   TDs (Last 10 Games): 7
 
 [FEATURED] CARD 3
-HERO: 0.86 Expected TD/Game
-PLAYER: Kenneth Walker III (KC)
-MATCHUP: @ LA (Thursday 20:15 ET)
-Support Stats:
-  Inside 10 Opportunities: 28
-  End Zone Targets: 1
-  TDs (Last 10 Games): 11
-
-[FEATURED] CARD 4
 HERO: 0.80 Expected TD/Game
 PLAYER: Jahmyr Gibbs (DET)
 MATCHUP: @ ATL (Sunday 13:00 ET)
@@ -46,6 +37,15 @@ Support Stats:
   Inside 10 Opportunities: 31
   End Zone Targets: 1
   TDs (Last 10 Games): 16
+
+[FEATURED] CARD 4
+HERO: 0.79 Expected TD/Game
+PLAYER: Kenneth Walker III (KC)
+MATCHUP: @ LA (Thursday 20:15 ET)
+Support Stats:
+  Inside 10 Opportunities: 29
+  End Zone Targets: 1
+  TDs (Last 10 Games): 12
 
 CARD 5 (alternate)
 HERO: 0.69 Expected TD/Game
@@ -147,15 +147,6 @@ Support Stats:
   TDs (Last 10 Games): 4
 
 CARD 16 (alternate)
-HERO: 0.54 Expected TD/Game
-PLAYER: Kyren Williams (LA)
-MATCHUP: vs KC (Thursday 20:15 ET)
-Support Stats:
-  Inside 10 Opportunities: 20
-  End Zone Targets: 1
-  TDs (Last 10 Games): 7
-
-CARD 17 (alternate)
 HERO: 0.53 Expected TD/Game
 PLAYER: Denzel Boston (CLE) [rookie]
 MATCHUP: vs CIN (Sunday 13:00 ET)
@@ -163,6 +154,15 @@ Support Stats:
   Inside 10 Opportunities: 8
   End Zone Targets: 11
   TDs (Last 10 Games): 3
+
+CARD 17 (alternate)
+HERO: 0.49 Expected TD/Game
+PLAYER: Kyren Williams (LA)
+MATCHUP: vs KC (Thursday 20:15 ET)
+Support Stats:
+  Inside 10 Opportunities: 18
+  End Zone Targets: 1
+  TDs (Last 10 Games): 6
 
 CARD 18 (alternate)
 HERO: 0.49 Expected TD/Game
@@ -212,8 +212,8 @@ PLAYER: Kenneth Walker III (KC)
 MATCHUP: @ LA (Thursday 20:15 ET)
 Support Stats:
   Carries/Game: 19.9
-  Targets/Game: 4.6
-  Snap Share: 74.0%
+  Targets/Game: 4.4
+  Snap Share: 72.7%
 
 [FEATURED] CARD 3
 HERO: 22.6 Touches/Game
@@ -261,15 +261,6 @@ Support Stats:
   Snap Share: 74.2%
 
 CARD 8 (alternate)
-HERO: 17.5 Touches/Game
-PLAYER: Kyren Williams (LA)
-MATCHUP: vs KC (Thursday 20:15 ET)
-Support Stats:
-  Carries/Game: 13.7
-  Targets/Game: 5.1
-  Snap Share: 63.8%
-
-CARD 9 (alternate)
 HERO: 20.6 Touches/Game
 PLAYER: Bucky Irving (TB)
 MATCHUP: vs LAC (Sunday 13:00 ET)
@@ -278,7 +269,7 @@ Support Stats:
   Targets/Game: 3.1
   Snap Share: 64.3%
 
-CARD 10 (alternate)
+CARD 9 (alternate)
 HERO: 19.1 Touches/Game
 PLAYER: Tony Pollard (TEN)
 MATCHUP: vs WAS (Sunday 13:00 ET)
@@ -287,16 +278,7 @@ Support Stats:
   Targets/Game: 3.3
   Snap Share: 67.5%
 
-CARD 11 (alternate)
-HERO: 17.0 Touches/Game
-PLAYER: Christian McCaffrey (SF)
-MATCHUP: @ NYG (Sunday 13:00 ET)
-Support Stats:
-  Carries/Game: 12.7
-  Targets/Game: 5.4
-  Snap Share: 69.1%
-
-CARD 12 (alternate)
+CARD 10 (alternate)
 HERO: 18.5 Touches/Game
 PLAYER: Jonah Coleman (DEN) [rookie]
 MATCHUP: vs MIA (Sunday 16:05 ET)
@@ -305,7 +287,7 @@ Support Stats:
   Targets/Game: 4.8
   Snap Share: 55.6%
 
-CARD 13 (alternate)
+CARD 11 (alternate)
 HERO: 19.1 Touches/Game
 PLAYER: D'Andre Swift (CHI)
 MATCHUP: vs JAX (Sunday 13:00 ET)
@@ -314,7 +296,16 @@ Support Stats:
   Targets/Game: 3.5
   Snap Share: 61.4%
 
-CARD 14 (alternate)
+CARD 12 (alternate)
+HERO: 17.0 Touches/Game
+PLAYER: Christian McCaffrey (SF)
+MATCHUP: @ NYG (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 12.7
+  Targets/Game: 5.4
+  Snap Share: 69.1%
+
+CARD 13 (alternate)
 HERO: 16.9 Touches/Game
 PLAYER: Ashton Jeanty (LV)
 MATCHUP: BYE
@@ -322,6 +313,15 @@ Support Stats:
   Carries/Game: 12.4
   Targets/Game: 5.9
   Snap Share: 67.7%
+
+CARD 14 (alternate)
+HERO: 16.5 Touches/Game
+PLAYER: Kyren Williams (LA)
+MATCHUP: vs KC (Thursday 20:15 ET)
+Support Stats:
+  Carries/Game: 12.9
+  Targets/Game: 4.8
+  Snap Share: 63.2%
 
 CARD 15 (alternate)
 HERO: 16.7 Touches/Game
@@ -571,7 +571,7 @@ Visual layout: TODO - not yet designed
 
 --- WR — most vulnerable defences (matchup signal: very weak, rho 0.034) ---
 1. NE (vs BUF)  score 93.3
-2. MIA (@ DEN)  score 90.2
+2. MIA (@ DEN)  score 90.8
 3. TEN (vs WAS)  score 89.4
 4. LAC (@ TB)  score 87.0
 5. DAL (@ SEA)  score 85.3
@@ -588,7 +588,7 @@ TEAM: PHI
 MATCHUP: @ ARI (Sunday 16:05 ET)
 Support Stats:
   Offensive Punt Rank: 1 of 32
-  Defensive Stop Rank: 10 of 32
+  Defensive Stop Rank: 9 of 32
   Punts/Game: 5.1
 
 [FEATURED] CARD 2
@@ -606,7 +606,7 @@ TEAM: DEN
 MATCHUP: vs MIA (Sunday 16:05 ET)
 Support Stats:
   Offensive Punt Rank: 3 of 32
-  Defensive Stop Rank: 11 of 32
+  Defensive Stop Rank: 10 of 32
   Punts/Game: 5.0
 
 [FEATURED] CARD 4
@@ -615,7 +615,7 @@ TEAM: PIT
 MATCHUP: vs HOU (Sunday 20:20 ET)
 Support Stats:
   Offensive Punt Rank: 4 of 32
-  Defensive Stop Rank: 15 of 32
+  Defensive Stop Rank: 13 of 32
   Punts/Game: 4.4
 
 CARD 5 (alternate)
@@ -678,11 +678,11 @@ TEAM: WAS
 MATCHUP: @ TEN (Sunday 13:00 ET)
 Support Stats:
   Offensive Punt Rank: 11 of 32
-  Defensive Stop Rank: 12 of 32
+  Defensive Stop Rank: 11 of 32
   Punts/Game: 4.4
 
 CARD 12 (alternate)
-HERO: 63.4 Punt Radar Score
+HERO: 62.8 Punt Radar Score
 TEAM: HOU
 MATCHUP: @ PIT (Sunday 20:20 ET)
 Support Stats:
@@ -700,43 +700,43 @@ Support Stats:
   Punts/Game: 3.6
 
 CARD 14 (alternate)
+HERO: 55.0 Punt Radar Score
+TEAM: NYJ
+MATCHUP: BYE
+Support Stats:
+  Offensive Punt Rank: 14 of 32
+  Defensive Stop Rank: 14 of 32
+  Punts/Game: 3.7
+
+CARD 15 (alternate)
+HERO: 54.7 Punt Radar Score
+TEAM: GB
+MATCHUP: @ NO (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 15 of 32
+  Defensive Stop Rank: 25 of 32
+  Punts/Game: 3.9
+
+CARD 16 (alternate)
 HERO: 54.4 Punt Radar Score
 TEAM: SEA
 MATCHUP: vs DAL (Monday 20:15 ET)
 Support Stats:
-  Offensive Punt Rank: 14 of 32
+  Offensive Punt Rank: 16 of 32
   Defensive Stop Rank: 1 of 32
   Punts/Game: 4.2
 
-CARD 15 (alternate)
+CARD 17 (alternate)
 HERO: 54.1 Punt Radar Score
 TEAM: NYG
 MATCHUP: vs SF (Sunday 13:00 ET)
 Support Stats:
-  Offensive Punt Rank: 15 of 32
+  Offensive Punt Rank: 17 of 32
   Defensive Stop Rank: 2 of 32
   Punts/Game: 4.2
 
-CARD 16 (alternate)
-HERO: 53.4 Punt Radar Score
-TEAM: NYJ
-MATCHUP: BYE
-Support Stats:
-  Offensive Punt Rank: 16 of 32
-  Defensive Stop Rank: 14 of 32
-  Punts/Game: 3.7
-
-CARD 17 (alternate)
-HERO: 53.1 Punt Radar Score
-TEAM: GB
-MATCHUP: @ NO (Sunday 13:00 ET)
-Support Stats:
-  Offensive Punt Rank: 17 of 32
-  Defensive Stop Rank: 25 of 32
-  Punts/Game: 3.9
-
 CARD 18 (alternate)
-HERO: 48.4 Punt Radar Score
+HERO: 49.4 Punt Radar Score
 TEAM: LV
 MATCHUP: BYE
 Support Stats:
@@ -754,7 +754,7 @@ Support Stats:
   Punts/Game: 3.7
 
 CARD 20 (alternate)
-HERO: 45.6 Punt Radar Score
+HERO: 47.2 Punt Radar Score
 TEAM: NE
 MATCHUP: vs BUF (Sunday 16:25 ET)
 Support Stats:

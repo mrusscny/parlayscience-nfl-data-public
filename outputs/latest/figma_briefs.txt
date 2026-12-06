@@ -1,4 +1,4 @@
-Generated at 2026-12-05 15:38:28 EST
+Generated at 2026-12-06 15:39:57 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -333,15 +333,6 @@ Support Stats:
   Snap Share: 68.1%
 
 CARD 16 (alternate)
-HERO: 18.3 Touches/Game
-PLAYER: Breece Hall (NYJ)
-MATCHUP: BYE
-Support Stats:
-  Carries/Game: 15.4
-  Targets/Game: 3.3
-  Snap Share: 52.9%
-
-CARD 17 (alternate)
 HERO: 23.3 Touches/Game
 PLAYER: James Cook (BUF)
 MATCHUP: @ NE (Sunday 16:25 ET)
@@ -349,6 +340,15 @@ Support Stats:
   Carries/Game: 21.9
   Targets/Game: 2.0
   Snap Share: 63.1%
+
+CARD 17 (alternate)
+HERO: 18.3 Touches/Game
+PLAYER: Breece Hall (NYJ)
+MATCHUP: BYE
+Support Stats:
+  Carries/Game: 15.4
+  Targets/Game: 3.3
+  Snap Share: 52.9%
 
 CARD 18 (alternate)
 HERO: 17.4 Touches/Game

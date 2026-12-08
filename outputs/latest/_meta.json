@@ -1,14 +1,14 @@
 {
   "week": {
     "season": 2026,
-    "week": 13,
+    "week": 14,
     "prior_season": 2025,
     "is_preseason": false,
-    "completed_weeks": 12,
-    "first_kickoff": "2026-12-03",
-    "last_game": "2026-12-07",
-    "generated_at_et": "2026-12-06T15:39:28-05:00",
-    "label": "2026-week-13"
+    "completed_weeks": 13,
+    "first_kickoff": "2026-12-10",
+    "last_game": "2026-12-14",
+    "generated_at_et": "2026-12-08T18:36:47-05:00",
+    "label": "2026-week-14"
   },
   "blend": {
     "prior": 0.0,
